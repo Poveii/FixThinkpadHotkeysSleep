@@ -57,7 +57,7 @@ And if you getting the Menu Boot Picker from Opencore, you can skip it enabling 
 
 ## Need a help?
 
-The issues section can be used for that, but please provide a lot of details of your issue and try things looking for on the internet.
+The issues section can be used for that, but please provide a lot of details of your issue and try things looking for on the internet. And you aware that I'll close issues due inactivity.
 
 ## Thanks for helping
 
