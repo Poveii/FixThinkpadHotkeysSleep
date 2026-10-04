@@ -51,6 +51,14 @@ Okay, is it working? No? Oh, dude... Somethings that can helps (one for attempt 
 - Add [HibernationFixup](https://github.com/acidanthera/HibernationFixup) and this `hbfx-ahbm=55` to your boot-args
 - Set **HibernateMode** in Misc -> Boot to `NVRAM`
 
+And if it's still not working, still get into S3 state (sleep) instead of S4 state (hibernation), try this (one command at time):
+
+```
+sudo rm /var/vm/sleepimage
+sudo touch /var/vm/sleepimage
+sudo chflags uchg /var/vm/sleepimage
+```
+
 If it's showing a "CMOS Checksum Bad" or something like that, you'll need to play with the RTC ranges (I'm working in a helper cli for that): [Dortania Guide for that](https://dortania.github.io/OpenCore-Post-Install/misc/rtc.html).
 
 And if you getting the Menu Boot Picker from Opencore, you can skip it enabling it the quirk HibernationSkipsPicker in Misc -> Boot in your config.plist.
